@@ -1,0 +1,55 @@
+# Como realizar um Pylestras?
+
+Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outro meio de realização, é só um guia para ajudar quem nunca realizou um encontro.
+
+
+1. Inicie uma discussão sobre a convocação para um edição do Pylestras em qualquer [canal de comunicação](Onde nos encontrar) do PUG.
+
+2. Criar um call for papers usando alguma ferramenta de terceiros para simplificar o processo;
+  * http://speakerfight.com
+  * http://call4paperz.com
+
+  **Obs**: temos usado palestras de 30 min
+
+3. Enviar email para possíveis palestrantes para estimular a submissão de trabalhos;
+
+4. Escolher uma data e hora, se possível com pelo menos 20 dias de antecedência para ajudar na divulgação;
+  Pode ser escolhida com o grupo, com uma enquete, ou simplesmente sugerida
+  **Obs**: na última pesquisa o horário mais votado foi: 9:00 am
+
+5. Fazer contato com possíveis locais para realização do evento;
+  * Sala para 50 pessoas;
+  * Projetor, pincel, mesa para coffee break.
+
+6. Criar formulário de inscrição com ferramenta de terceiros:
+  * Google Docs
+  * Eventick
+  
+  **Obs**: aqui cabe cobrar ou não uma taxa, na última pesquisa uma taxa de inscrição aceitável foi: R$ 15,00
+
+7. Criar página do evento no http://pylestras.org
+
+8. Organizar horário das palestras com os palestrantes
+
+9. Fazer divulgação em redes sociais e outros grupos com interesse comum;
+  * Divulgar palestra por palestra na página do facebook(sempre com o link para inscrição);
+  * Fazer anúncio nas listas de discussão e grupos do facebook;
+  * Fazer anúncio pago no facebook
+  **Obs**: um banner digital com as informações chave do evento ajuda muito na divulgação
+
+10. Buscar apoio e patrocinadores;
+  * Se possível conseguir algo para sorteio;
+  * Para buscar patrocínio pode-se usar os [[documentos oficiais do PUG-CE]] sobre patrocínio;
+
+11. Organizar coffee break;
+  * Pode ser self-made	
+  * Contratar uma empresa especializada, geralmente é a melhor opção, fizemos os últimos com a Panebox(por contato aqui)
+
+12. Pós-evento
+  * Postar fotos nas redes sociais
+  * Pegar slides e links para atualizar página do Pylestras
+  * Entregar itens sorteados
+  * Fazer enquete para melhoria
+
+13. Prestação de contas
+  * Pode ser usado como base o documento `Prestação de contas` nos [[documentos oficiais do PUG-CE]]
