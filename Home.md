@@ -11,5 +11,3 @@ Bem-vindo ao PugPedia a wiki para compartilhar conhecimentos sobre o PUG-CE!
 [[Documentos oficiais do PUG-CE]]
 
 [[Material gráfico]]
-
-https://pugce.org
