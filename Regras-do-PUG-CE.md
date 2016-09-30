@@ -11,3 +11,5 @@ E lembre-se que:
 
 * Justiça é sinônimo de equilíbrio
 * Todos estão sempre fazendo o seu melhor
+
+Na dúvida, consulte o [Smallacts Manifesto](http://smallactsmanifesto.org/)
