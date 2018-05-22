@@ -3,7 +3,7 @@
 Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outro meio de realização, é só um guia para ajudar quem nunca realizou um encontro.
 
 
-1. Inicie uma discussão sobre a convocação para um edição do Pylestras em qualquer [canal de comunicação](Onde nos encontrar) do PUG.
+1. Inicie uma discussão sobre a convocação para um edição do Pylestras em qualquer  [canal de comunicação](https://github.com/pugce/pugpedia/wiki/Onde-nos-encontrar%3F) do PUG.
 
 2. Criar um call for papers usando alguma ferramenta de terceiros para simplificar o processo;
   * http://speakerfight.com
