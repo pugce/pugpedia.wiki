@@ -7,7 +7,6 @@ Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outr
 
 2. Criar um call for papers usando alguma ferramenta de terceiros para simplificar o processo;
   * http://speakerfight.com
-  * http://call4paperz.com
 
   **Obs**: temos usado palestras de 30 min
 
