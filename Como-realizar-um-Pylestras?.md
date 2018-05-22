@@ -49,6 +49,7 @@ Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outr
   * Postar fotos nas redes sociais
   * Pegar slides e links para atualizar página do Pylestras
   * Entregar itens sorteados
+  * Entregar certificados aos participantes (se pertinente)
   * Fazer enquete para melhoria
 
 13. Prestação de contas
