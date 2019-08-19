@@ -1,6 +1,6 @@
 # Como realizar um Pylestras?
 
-Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outro meio de realização, é só um guia para ajudar quem nunca realizou um encontro.
+Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outro meio de realização, esse documento é só um guia para ajudar quem nunca realizou um encontro.
 
 
 1. Inicie uma discussão sobre a convocação para um edição do Pylestras em qualquer  [canal de comunicação](https://github.com/pugce/pugpedia/wiki/Onde-nos-encontrar%3F) do PUG.
@@ -40,16 +40,26 @@ Todos os passos abaixo são sugeridos, o encontro pode ter outro formato ou outr
   * Se possível conseguir algo para sorteio;
   * Para buscar patrocínio pode-se usar os [[documentos oficiais do PUG-CE]] sobre patrocínio;
 
-11. Organizar coffee break;
+11. Buscar ajuda volunta'ria para o dia do evento
+  * Buscar ajuda volunta'ria nos canais do pug-ce e' mais eficiente quando as tarefas sao dividias previamente, examplo a mensagem abaixo enviada pela Ryllari durante a organizacao do XVII Pylestras:
+> Bom dia, galera!
+> O @Marcos Vinithius e o @David Levy estão organizando o Pylestras de Setembro e estão precisando de ajuda na organização durante o dia do evento nas seguintes áreas:
+> - Recepção / Credenciamento: 2 pessoas
+> - Coffee break: 1 pessoa + eles dois
+> - Fotos: 1 pessoa (se tiver câmera semi-profissional, melhor)
+> - Apresentar os palestrantes: 1 pessoa
+> Quem tiver interesse em ajudar, copia esta mensagem e preenche com o nome no que pode ajudar e fala com o Marcos (:
+
+12. Organizar coffee break;
   * Pode ser self-made	
   * Contratar uma empresa especializada, geralmente é a melhor opção, fizemos os últimos com a Panebox(por contato aqui)
 
-12. Pós-evento
+13. Pós-evento
   * Postar fotos nas redes sociais
   * Pegar slides e links para atualizar página do Pylestras
   * Entregar itens sorteados
   * Entregar certificados aos participantes (se pertinente)
   * Fazer enquete para melhoria
 
-13. Prestação de contas
+14. Prestação de contas
   * Pode ser usado como base o documento `Prestação de contas` nos [[documentos oficiais do PUG-CE]]
